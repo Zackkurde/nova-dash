@@ -6,7 +6,9 @@
 // your only weapon is the dash — burst through the swarm to destroy it, chain kills for a combo
 // multiplier, grab stars to recharge dash charges, survive escalating waves. Menu, HUD (score,
 // hi-score, level, lives, dash charges, combo), pause, game over with final score and restart,
-// WebAudio synthesized sound effects, touch controls, no external assets.
+// WebAudio synthesized sound effects, touch controls, no external assets. Screenshots in
+// screenshots/ are four fresh 1280x720 renders of the final game file: 1-play.jpg (the cover:
+// mid-game action, score 300, swarm on screen), 2-menu.jpg, 3-gameover.jpg, 4-paused.jpg.
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
